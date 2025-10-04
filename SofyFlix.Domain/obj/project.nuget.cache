@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "FUvZmQ0kMEg=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\V\\RiderProjects\\SofyFlix\\SofyFlix.Domain\\SofyFlix.Domain.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\V\\.nuget\\packages\\microsoft.aspnetcore.openapi\\9.0.7\\microsoft.aspnetcore.openapi.9.0.7.nupkg.sha512",
+    "C:\\Users\\V\\.nuget\\packages\\microsoft.openapi\\1.6.17\\microsoft.openapi.1.6.17.nupkg.sha512"
+  ],
+  "logs": []
+}

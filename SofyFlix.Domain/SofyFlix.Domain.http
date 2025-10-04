@@ -1,0 +1,6 @@
+@SofyFlix.Domain_HostAddress = http://localhost:5277
+
+GET {{SofyFlix.Domain_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
